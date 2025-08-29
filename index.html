@@ -1,0 +1,256 @@
+<!DOCTYPE html><!-- Handled by Exflow.site --><html data-wf-page="68b1e48d92b33ba9637bd1ed" data-wf-site="68b1e48c92b33ba9637bd153" data-wf-status="1"><head><meta charset="utf-8"/><title>Interactive JS Ripple Effect</title><meta content="Interactive JS Ripple Effect" property="og:title"/><meta content="Interactive JS Ripple Effect" property="twitter:title"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Webflow" name="generator"/><link href="css/kauanas-fantastic-site.webflow.shared.d361b1c74.css" rel="stylesheet" type="text/css"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous"/><script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script><script type="text/javascript">WebFont.load({  google: {    families: ["DM Sans:300,regular,500,600,700,800,900","Pixelify Sans:regular,500,600,700","Rubik Pixels:regular"]  }});</script><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/><link href="images/app-icon.png" rel="apple-touch-icon"/></head><body class="body-black"><div class="nav"><div class="navigation"><a href="/" aria-current="page" class="nav_link w-inline-block w--current"><img loading="lazy" src="images/group-20-2-.svg" alt=""/></a><div class="navigation_buttons-wrapper"><a anm-stagger-btn="wrap" anm-reverse="true" anm-direction="up" href="https://www.neue.world/" target="_blank" class="navigation-button white w-inline-block"><div class="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 21 20" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+<g clip-path="url(#clip0_1196_4003)">
+<path d="M1.92656 6.66875H19.0703V19.05H20.0203V3.8125H19.0703V5.7125H1.92656V3.8125H0.976562V19.05H1.92656V6.66875Z" fill="currentColor"/>
+<path d="M19.0672 2.85645H18.1172V3.8127H19.0672V2.85645Z" fill="currentColor"/>
+<path d="M19.0734 19.0498H1.92969V19.9998H19.0734V19.0498Z" fill="currentColor"/>
+<path d="M16.2125 11.4316H14.3063V12.3816H13.3563V11.4316H11.45V12.3816H10.5V14.2879H11.45V15.2379H12.4V16.1879H13.3563V17.1441H14.3063V16.1879H15.2563V15.2379H16.2125V14.2879H17.1625V12.3816H16.2125V11.4316Z" fill="currentColor"/>
+<path d="M16.2141 8.56836H15.2578V9.52461H16.2141V8.56836Z" fill="currentColor"/>
+<path d="M12.4031 8.56836H11.4531V9.52461H12.4031V8.56836Z" fill="currentColor"/>
+<path d="M8.59687 16.1875H7.64062V17.1438H8.59687V16.1875Z" fill="currentColor"/>
+<path d="M8.59687 12.3809H7.64062V13.3309H8.59687V12.3809Z" fill="currentColor"/>
+<path d="M8.59687 8.56836H7.64062V9.52461H8.59687V8.56836Z" fill="currentColor"/>
+<path d="M4.78594 16.1875H3.83594V17.1438H4.78594V16.1875Z" fill="currentColor"/>
+<path d="M4.78594 12.3809H3.83594V13.3309H4.78594V12.3809Z" fill="currentColor"/>
+<path d="M4.78594 8.56836H3.83594V9.52461H4.78594V8.56836Z" fill="currentColor"/>
+<path d="M5.73906 2.85625V3.8125H6.68906V2.85625H14.3078V3.8125H15.2578V2.85625H18.1203V1.90625H15.2578V0H14.3078V1.90625H6.68906V0H5.73906V1.90625H2.88281V2.85625H5.73906Z" fill="currentColor"/>
+<path d="M2.88594 2.85645H1.92969V3.8127H2.88594V2.85645Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_1196_4003">
+<rect width="20" height="20" fill="currentColor" transform="translate(0.5)"/>
+</clipPath>
+</defs>
+</svg></div><div class="text-wrap"><div anm-stagger-btn="text" class="btn-text">Visit neue.world</div></div></a><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://www.neue.world/contact-us" target="_blank" class="navigation-button no-bg hide-mobile hide w-inline-block"><img loading="lazy" src="images/email-envelope-close.svg" alt="" class="hide"/><div class="text-wrap"><div anm-stagger-btn="text" class="btn-text">Hire Us</div></div></a><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://webflow.com/made-in-webflow/website/neueworld-js-ripple-effect" target="_blank" class="navigation-button no-bg hide-mobile w-inline-block"><div class="code-embed-2 w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 25 24" fill="none">
+<g clip-path="url(#clip0_1196_1812)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.5 4L16.8418 20H9.64881L12.8537 13.3689H12.7099C10.0659 17.0372 6.12093 19.452 0.5 20V13.4606C0.5 13.4606 4.09586 13.2337 6.20976 10.8584H0.5V4.00012H6.91714V9.64098L7.06118 9.64035L9.68344 4.00012H14.5365V9.60521L14.6807 9.60496L17.4014 4H24.5Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_1196_1812">
+<rect width="24" height="24" fill="currentColor" transform="translate(0.5)"/>
+</clipPath>
+</defs>
+</svg></div><div class="text-wrap"><div anm-stagger-btn="text" class="btn-text">Clone in Webflow</div></div></a></div><div class="nav_border white"></div></div></div><section class="hero"><div class="page-inner"><div class="heading-wrap"><h1 class="heading_text white">Ripple Effect</h1><div class="text_24">Photos by Fine Art Photographer Lexi Laine</div></div><div class="btn-wrap hide-desk"><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://webflow.com/made-in-webflow/website/neueworld-js-ripple-effect" target="_blank" class="navigation-button no-bg hide-mobile show w-inline-block"><div class="code-embed-2 w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 25 24" fill="none">
+<g clip-path="url(#clip0_1196_1812)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.5 4L16.8418 20H9.64881L12.8537 13.3689H12.7099C10.0659 17.0372 6.12093 19.452 0.5 20V13.4606C0.5 13.4606 4.09586 13.2337 6.20976 10.8584H0.5V4.00012H6.91714V9.64098L7.06118 9.64035L9.68344 4.00012H14.5365V9.60521L14.6807 9.60496L17.4014 4H24.5Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_1196_1812">
+<rect width="24" height="24" fill="currentColor" transform="translate(0.5)"/>
+</clipPath>
+</defs>
+</svg></div><div class="text-wrap"><div anm-stagger-btn="text" class="btn-text">Clone in Webflow</div></div></a></div></div></section><section class="text_section"><div class="padding-global padding-section-medium"><div class="w-layout-blockcontainer container-large w-container"><div class="about-main-wrap"><div class="about_text-wrap"><div class="content-text">Smooth ripple reveal with CDN-based JS. Ideal for showcasing visuals in an elegant, animated layout.</div><div class="hide w-embed w-script"><script src="https://unpkg.com/split-type"></script>
+<script  src="https://cdn.jsdelivr.net/gh/timothydesign/script/split-type.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/ScrollTrigger.min.js">
+</script>
+<style>
+  html:not(.w-editor) [data-text-split] {
+    visibility: hidden;
+  }
+
+  .content-text .word {
+    display: inline-flex; /* Helps align characters properly */
+    flex-wrap: nowrap;    /* Prevents breaking */
+  }
+
+  .content-text .char {
+    display: inline-block; /* Ensures characters animate properly */
+  }
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  gsap.registerPlugin(ScrollTrigger); // Ensure ScrollTrigger is registered
+
+  document.querySelectorAll('.content-text').forEach(element => {
+    if (element) {
+      new SplitType(element, {
+        types: 'words',
+        tagName: 'span'
+      });
+
+      const words = element.querySelectorAll('.word');
+
+      // Set initial state
+      gsap.set(words, { color: "#1E211E33", opacity: 0.8 });
+
+      // Scroll-triggered animation
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: element,
+          start: "top 80%", // Start earlier
+          end: "top 20%",   // End later
+          scrub: true,      // Smooth animation
+        }
+      })
+      .set(element, { visibility: "visible" }) // Make visible
+      .to(words, { 
+        opacity: 1, 
+        color: "#1E211E", 
+        duration: 6, 
+        stagger: 0.4, 
+        ease: "power3.inOut" 
+      });
+    }
+  });
+});
+
+</script></div></div></div></div></div></section><section class="grid"><div class="w-layout-blockcontainer container-large cc-large w-container"><div class="grid_wrapper"><div class="left-wrap"><div class="card_inner-flex _1"><div class="grid_card card_1"></div><div class="grid_text-wrap"><div class="card_heading">Lightweight hover reveal, no bloat</div><div class="card_para-wrap"><div class="card_para">Built with vanilla JS + CDN. Zero dependencies. Fully responsive.<br/></div></div></div></div><div class="card_inner-flex hide-tablet"><div class="grid_card card_3"></div><div class="grid_text-wrap"><div class="card_heading">Visual-first, dev-tested</div><div class="card_para-wrap cc-32"><div class="card_para">Image-heavy? No problem. This layout is optimized for lazy loading and CLS.<br/></div></div></div></div><div class="card_inner-flex _2 hide-desk"><div class="grid_card card_2"></div><div class="grid_text-wrap"><div class="card_heading">Bento grid powered by flex logic</div><div class="card_para-wrap"><div class="card_para">Modular. Reusable. No position hacks. Drop it into any build.<br/></div></div></div></div></div><div class="right_wrap"><div class="card_inner-flex _2 hide-tablet"><div class="grid_card card_2"></div><div class="grid_text-wrap"><div class="card_heading">Bento grid powered by flex logic</div><div class="card_para-wrap"><div class="card_para">Modular. Reusable. No position hacks. Drop it into any build.<br/></div></div></div></div><div class="card_inner-flex hide-desk"><div class="grid_card card_3"></div><div class="grid_text-wrap"><div class="card_heading">Visual-first, dev-tested</div><div class="card_para-wrap cc-32"><div class="card_para">Image-heavy? No problem. This layout is optimized for lazy loading and CLS.<br/></div></div></div></div><div class="card_inner-flex"><div class="grid_card card_4"></div><div class="grid_text-wrap"><div class="card_heading">Production-grade cloneable</div><div class="card_para-wrap cc-35"><div class="card_para">Clean class naming, scalable structure. Clone, extend, and deploy in minutes.<br/></div></div></div></div></div></div></div></section><div class="footer"><div class="footer_text-wrap"><div class="footer_heading">Make it yours.</div><div class="fotter-center-wrap"><div class="footer_para">Perfect for designers who want depth without drag.</div></div></div><div class="fotter-bottom"><div class="footer-text">© NEUE WORLD <span class="copyright-year">year</span>. ALL RIGHTS RESERVED.</div><a href="https://www.neue.world/" target="_blank" class="footer-link">Made with ❤️ by Neue World</a><div class="social-wrap"><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://www.instagram.com/neueworld/" class="social-link w-inline-block"><div class="text-wrap"><div anm-stagger-btn="text">INSTAGRAM</div></div></a><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://webflow.com/@neueworldagency" class="social-link w-inline-block"><div class="text-wrap"><div anm-stagger-btn="text">WEBFLOW</div></div></a><a anm-reverse="true" anm-stagger-btn="wrap" anm-direction="up" href="https://www.linkedin.com/company/neue-world/?viewAsMember=true" class="social-link w-inline-block"><div class="text-wrap"><div anm-stagger-btn="text">LINKEDIN</div></div></a></div></div></div><script src="js/jquery.js?site=68b1e48c92b33ba9637bd153" type="text/javascript"  ></script><script src="js/webflow.schunk.36b8fb49256177c8.js" type="text/javascript"></script><script src="js/webflow-script.js" type="text/javascript"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script> 
+
+<script>
+// Get the current year for copyright
+const currentYear = new Date().getFullYear();
+const yearElements = document.querySelectorAll('.copyright-year');
+yearElements.forEach(element => {
+  element.innerHTML = currentYear;
+});
+</script>
+<script>
+function setupCopyTriggers() {
+  const copyTriggers = document.querySelectorAll('[anm-copy="trigger"]')
+
+  copyTriggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const textElement = trigger.querySelector('*')
+
+      if (textElement) {
+        const originalText = textElement.textContent
+        navigator.clipboard
+          .writeText(originalText)
+          .then(() => {
+            textElement.textContent = 'Copied!'
+            setTimeout(() => {
+              textElement.textContent = originalText
+            }, 2000)
+          })
+          .catch(err => {
+            console.error('Failed to copy text: ', err)
+          })
+      }
+    })
+  })
+}
+
+setupCopyTriggers()
+
+function buttonStaggerAnimation() {
+  const buttons = document.querySelectorAll('[anm-stagger-btn=wrap]')
+
+  buttons.forEach(button => {
+    const text = button.querySelector('[anm-stagger-btn=text]')
+    const direction = button.getAttribute('anm-direction')
+    const isReverse = button.getAttribute('anm-reverse')
+    const stagger = button.getAttribute('anm-stagger') || 0.0075
+    const delay = button.getAttribute('anm-delay') || 0
+    const duration = button.getAttribute('anm-duration') || 0.5
+    const ease = button.getAttribute('anm-ease') || 'power3.inOut'
+    const custom = button.getAttribute('anm-custom') || ''
+
+    const parseCustomAttribute = attr => {
+      const props = {}
+      if (attr) {
+        attr.split(',').forEach(pair => {
+          const [key, value] = pair.split(':').map(item => item.trim())
+          if (key && value) {
+            props[key] = value
+          }
+        })
+      }
+      return props
+    }
+
+    const transformValuesForToState = (element, props) => {
+      const transformedValues = {}
+      const computedStyles = window.getComputedStyle(element)
+      for (const key in props) {
+        let value = props[key]
+        if (key === 'opacity') {
+          transformedValues[key] = '1'
+        } else {
+          transformedValues[key] = value.replace(/(\d+(\.\d+)?)/g, match => {
+            const unitMatch = match.match(/(\d+(\.\d+)?)(px|rem|em|%|vh|vw|dvh|dvw|deg|rad|grad|turn|cvw|cvh)?/)
+            return unitMatch ? `0${unitMatch[3] || ''}` : '0'
+          })
+
+          if (!/\d/.test(value)) {
+            transformedValues[key] = computedStyles[key] || value
+          }
+        }
+      }
+      return transformedValues
+    }
+
+    const animationProps = parseCustomAttribute(custom)
+    const toStateProps = transformValuesForToState(text, animationProps)
+
+    const textClone = text.cloneNode(true)
+    textClone.style.position = 'absolute'
+    text.after(textClone)
+
+    const textSplit = new SplitType(text, { types: 'chars' })
+    const clonedSplit = new SplitType(textClone, { types: 'chars' })
+
+    const timeline = gsap.timeline({
+      defaults: { ease: ease, delay: delay, duration: duration, stagger: stagger },
+      paused: true,
+    })
+
+    if (direction === 'up') {
+      textClone.style.top = '100%'
+      timeline
+        .fromTo(textSplit.chars, { yPercent: 0, ...animationProps }, { yPercent: -100, ...toStateProps })
+        .fromTo(clonedSplit.chars, { yPercent: 0, ...animationProps }, { yPercent: -100, ...toStateProps }, '<')
+    } else if (direction === 'down') {
+      textClone.style.top = '-100%'
+      timeline
+        .fromTo(textSplit.chars, { yPercent: 0, ...animationProps }, { yPercent: 100, ...toStateProps })
+        .fromTo(clonedSplit.chars, { yPercent: 0, ...animationProps }, { yPercent: 100, ...toStateProps }, '<')
+    }
+
+    button.addEventListener('mouseenter', () => {
+      timeline.restart()
+    })
+
+    button.addEventListener('mouseleave', () => {
+      if (isReverse === 'true') {
+        timeline.reverse()
+      } else {
+        return
+      }
+    })
+  })
+}
+
+buttonStaggerAnimation()
+</script>
+<script src="https://cdn.jsdelivr.net/npm/jquery.ripples@0.6.3/dist/jquery.ripples.min.js"></script>
+<script>
+$('.hero').ripples({
+	resolution: 512,
+	dropRadius: 15,
+	perturbance: 0.004,
+});
+
+$('.grid_card.card_1').ripples({
+	resolution: 512,
+	dropRadius: 10,
+	perturbance: 0.004,
+});
+$('.grid_card.card_2').ripples({
+	resolution: 512,
+	dropRadius: 12,
+	perturbance: 0.006,
+});
+$('.grid_card.card_3').ripples({
+	resolution: 512,
+	dropRadius: 15,
+	perturbance: 0.004,
+});
+$('.grid_card.card_4').ripples({
+	resolution: 512,
+	dropRadius: 5,
+	perturbance: 0.004,
+});
+</script>
+</body></html>
